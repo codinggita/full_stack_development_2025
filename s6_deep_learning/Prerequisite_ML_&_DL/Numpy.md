@@ -2248,7 +2248,7 @@ After completing this chapter, students should be able to:
 - Understand broadcasting and basic linear algebra.
 - Apply NumPy to pharmaceutical data analysis.
 
-## Recommended Learning Sequence for Your Students
+## Recommended Learning Sequence for Students
 
 Teach the topics in this order rather than jumping directly into advanced functions:
 
